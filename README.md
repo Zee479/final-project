@@ -313,6 +313,3 @@ Zara Naseer & Kiran Fatima
 Supervisor
 Prof. Dr. Rabia Saleem
 
-3. Texas Instruments. (2018). ADS1115 16-bit ADC
-Datasheet
-Made with ❤️ for Final Year Project — GCUF 2026
